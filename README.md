@@ -1,5 +1,5 @@
 # 💫 About Me:
- Hi I'm Korngmeng.<br>I'm currently a year 3  Datascience 's student.<br>I'm interesting in data engineer.
+ Hi I'm Korngmeng.<br>I'm currently a year 5  Datascience 's student.<br>I'm interesting in data engineer.
 
 
 ## 🌐 Socials:
